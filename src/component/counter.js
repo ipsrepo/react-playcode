@@ -13,7 +13,6 @@ const Counter = (props) => {
     const updateState = () => {
         const state = store.getState();
         setCount(state.count);
-        console.log(state)
     }
     const incrementHandler = () => {
         store.dispatch(plusAction())
