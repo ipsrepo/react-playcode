@@ -1,7 +1,7 @@
-import React, {Fragment, useState} from 'react';
-import Counter from './component/counter';
-import Test from './test/test';
-import Form from './Features/customHooks/form';
+import Counter from './Features/useCounter/counter';
+import AxoisAPI from './Features/useAxios/axoisAPI';
+import {Fragment} from 'react';
+import StatesUpdate from './Features/state_stateless/statesUpdate';
 
 const App = () => {
     const getDataHandler = (data) => {
@@ -9,10 +9,24 @@ const App = () => {
     }
 
     return (
-        <>
-            {/* <Form getData ={getDataHandler} /> */}
-            <Form />
-        </>
+        <Fragment>
+            {/*// Redux*/}
+            {/*<h3>Redux C</h3>*/}
+
+            {/*// Custom Hooks*/}
+            {/*<h3>Custom Hooks - Counter</h3>*/}
+            {/*<Counter/>*/}
+
+            // Custom Hooks - API
+            <h3>Custom Hooks - API</h3>
+            <AxoisAPI/>
+
+            {/*// State vs Stateless*/}
+            {/*<h3> State vs Stateless</h3>*/}
+            {/*<StatesUpdate />*/}
+
+
+        </Fragment>
     )
 
 }
