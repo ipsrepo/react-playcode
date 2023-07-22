@@ -1,11 +1,17 @@
-import {Fragment} from 'react';
+import './app.css';
+
+import {BrowserRouter as Router} from 'react-router-dom';
+import Header from './Views/header';
+import Content from './Views/content';
 
 const App = () => {
 
 
     return (
-        <Fragment>
-        </Fragment>
+        <Router>
+            <Header/>
+            <Content />
+        </Router>
     )
 
 }

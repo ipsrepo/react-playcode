@@ -1,0 +1,153 @@
+body{
+    margin: 0;
+    font-family: "Open sans", sans-serif;
+}
+.App {
+    display: flex;
+    justify-content: center;
+    font-family: "Open sans", sans-serif;
+}
+
+header{
+    height: 40px;
+    background: #26094a;
+    width: 100%;
+}
+header nav {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+header nav a{
+    color: #fff;
+    padding: 10px;
+    text-decoration: none;
+    font-size: 14px;
+    opacity: 0.5;
+}
+header nav a.active{
+    opacity:1
+}
+
+label {
+    font-weight: bold;
+    display: flex;
+    margin-bottom: 5px;
+}
+
+h2{
+    text-align: center;
+    font-family: "Open sans", sans-serif;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    margin: 32px auto;
+    width: 400px;
+    font-family: "Open sans", sans-serif;
+    font-size: 13px;
+    box-sizing: content-box;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 16px;
+}
+.form-subgroup input,
+input[type='text'],
+input[type='email'],
+input,
+textarea,select {
+    display: block;
+    padding: 6px 12px;
+    width: 100%;
+    font-size: 14px;
+    line-height: 1.42857143;
+    color: #555;
+    background-color: #fff;
+    background-image: none;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+.error-message{
+    color: red;
+    width: 100%;
+    font-weight: bold;
+    font-size: 12px;
+    margin: 4px 0 16px 0;
+}
+.btn{
+    padding: 8px 24px;
+    background: #d0d0d0;
+    border: none;
+    font-size: 13px;
+    letter-spacing: 0.8px;
+    color: #0b0b0b;
+    cursor: pointer;
+    float: right;
+    align-self: end;
+    margin-top: 12px;
+    font-weight: bold;
+}
+button:disabled,
+button[disabled]{
+    opacity: 0.5
+}
+
+.form-control {
+    margin-bottom: 12px;
+}
+
+.form-subgroup{
+    display: flex;
+    width: 100%;
+}
+.form-subgroup input{
+    margin-bottom: 6px;
+    flex-grow: 1;
+}
+.form-subgroup button{
+    margin-left: 12px;
+    height:30px;
+    width: 30px;
+    font-size: 18px;
+    border: solid 1px #271274;
+    color: #271274;
+    background: rgba(39, 18, 116, 0.04);
+    cursor: pointer;
+}
+
+.btn-primary{
+    background: #03c442;
+    color: #fff;
+}
+
+.btn-secondary{
+    float: left;
+}
+
+.button-container{
+    display: flex;
+}
+.error {
+    color: red;
+}
+
+.options-container, .options-group{
+    display: flex;
+    align-items: center;
+    padding-right: 24px;
+}
+.options-group{
+    margin-top: 12px;
+}
+.options-group .option-box{
+    height: 20px;
+    width: 20px;
+}
+.options-group .option-label{
+     padding-left: 4px;
+     font-weight: 600;
+ }
