@@ -1,0 +1,33 @@
+button {
+    background: #C21F39;
+    border: 1px solid #C21F39;
+    border-radius: 0;
+    color: #fff;
+    padding: 8px 16px;
+    cursor: pointer;
+    letter-spacing: .75px;
+    margin-top: 16px;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+button:hover {
+    background: transparent;
+    color: #C21F39;
+}
+
+.count {
+    font-size: 28px;
+    color: #8e4951;
+    font-weight: 700;
+}
+
+.flex-container {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+p {
+    font-size: 20px;
+    color: #8e4951;
+}
